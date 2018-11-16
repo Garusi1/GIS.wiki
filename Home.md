@@ -6,4 +6,5 @@ In this article I will explain you about My GIS.
 
 coords converter:
 
-1. UTM to GEO - or Cartesian to Radian
+1. UTM to GEO - or Cartesian to Radian. This class based on 
+
