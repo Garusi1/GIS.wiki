@@ -1,8 +1,10 @@
+
 Welcome to the GIS wiki!
 
 In this article I will explain you about My GIS.
 
-![](C:\Users\Student\Desktop\pic)
+![](file:///C:/Users/mgaru/Downloads/1.jpg)
+
 
 coords converter:
 
