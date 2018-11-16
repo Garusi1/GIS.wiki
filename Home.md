@@ -1,10 +1,9 @@
-
+# 
 Welcome to the GIS wiki!
 
 In this article I will explain you about My GIS.
 
-![](file:///C:/Users/mgaru/Downloads/1.jpg)
-
+![](https://photos.app.goo.gl/YtGPUYGRE4qyffQr8)
 
 coords converter:
 
