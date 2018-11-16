@@ -1,4 +1,4 @@
-# 
+[gis diagram](https://photos.app.goo.gl/YtGPUYGRE4qyffQr8)# 
 Welcome to the GIS wiki!
 
 In this article I will explain you about My GIS.
