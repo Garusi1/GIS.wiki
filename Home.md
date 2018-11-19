@@ -3,17 +3,15 @@ Welcome to the GIS wiki!
 
 In this article I will explain you about My GIS.
 
-![](https://photos.app.goo.gl/YtGPUYGRE4qyffQr8)
-
 coords converter:
 
-1. UTM2Geo- UTM to GEO - or Cartesian to Radian. This class based on https://stackoverflow.com/questions/176137/java-convert-lat-lon-to-utm  with small changes, as adding also coordinat z convertion.
-input: Point3d with coords by utm format.
-output: Point3d with converted coords from utm to geo.
+1. METER2Geo- meter to GEO - or Cartesian to polar. This class based on https://stackoverflow.com/questions/176137/java-convert-lat-lon-to-meter  with small changes, as adding also coordinat z convertion.
+input: Point3d with coords by meter format.
+output: Point3d with converted coords from meter to geo.
 
-2. Geo2UTM- GEO to UTM - or Radian to Cartesian. This class based on https://stackoverflow.com/questions/176137/java-convert-lat-lon-to-utm.  with small changes, as adding also coordinat z convertion. 
+2. Geo2METER- GEO to METER - or Radian to Cartesian. This class based on https://stackoverflow.com/questions/176137/java-convert-lat-lon-to-meter.  with small changes, as adding also coordinat z convertion. 
 input: Point3d with coords by geo format.
-output: new Point3d with converted coords from geo to utm.
+output: new Point3d with converted coords from geo to meter.
 
 3. add - adding 3d (metric) vector (point3d type) to geo type coord.
 input:  point3d geo type coord (gps), point3d metric vector.
